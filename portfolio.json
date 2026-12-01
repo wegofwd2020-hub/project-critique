@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:30:23+00:00",
+  "generated": "2026-12-01T12:30:19+00:00",
   "root": "/home/sivam/Documents/code/projects/AIStuff/STEM_studybuddy",
   "projects": [
     {
@@ -48,7 +48,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 52,
+        "last_commit_age_days": 53,
         "branch": "main"
       },
       "rigor": {
@@ -58,7 +58,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 52d"
+        "reason": "dormant \u2014 no commits in 53d"
       },
       "staleness": {
         "reviewed_sha": "76addee7704271e9bdfde9f10fe2119b9711b6b1",
@@ -112,7 +112,7 @@
       },
       "git": {
         "commits_30d": 122,
-        "last_commit_age_days": 1,
+        "last_commit_age_days": 2,
         "branch": "main"
       },
       "rigor": {
@@ -248,7 +248,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 55,
+        "last_commit_age_days": 56,
         "branch": "main"
       },
       "rigor": {
@@ -258,7 +258,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 55d"
+        "reason": "dormant \u2014 no commits in 56d"
       },
       "staleness": {
         "reviewed_sha": "d50bc3ef78c77f0cd8cd415e4c5782647de62bd0",
@@ -281,7 +281,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 112,
+        "last_commit_age_days": 113,
         "branch": "main"
       },
       "rigor": {
@@ -291,7 +291,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 112d"
+        "reason": "dormant \u2014 no commits in 113d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -314,7 +314,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 122,
+        "last_commit_age_days": 123,
         "branch": "main"
       },
       "rigor": {
@@ -324,7 +324,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 122d"
+        "reason": "dormant \u2014 no commits in 123d"
       },
       "staleness": {
         "reviewed_sha": "0effae1a327b241adb1dd671b2c27ea1b5726348",
@@ -347,7 +347,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 52,
+        "last_commit_age_days": 53,
         "branch": "main"
       },
       "rigor": {
@@ -357,7 +357,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 52d"
+        "reason": "dormant \u2014 no commits in 53d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -411,7 +411,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 71,
+        "last_commit_age_days": 72,
         "branch": "main"
       },
       "rigor": {
@@ -421,7 +421,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 71d"
+        "reason": "dormant \u2014 no commits in 72d"
       },
       "staleness": {
         "reviewed_sha": "de3d9fa243f1ad4e0f7763cee50693d12e9b270d",
@@ -475,7 +475,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 69,
+        "last_commit_age_days": 70,
         "branch": "main"
       },
       "rigor": {
@@ -485,7 +485,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 69d"
+        "reason": "dormant \u2014 no commits in 70d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -508,7 +508,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 52,
+        "last_commit_age_days": 53,
         "branch": "main"
       },
       "rigor": {
@@ -518,7 +518,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 52d"
+        "reason": "dormant \u2014 no commits in 53d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -572,7 +572,7 @@
       },
       "git": {
         "commits_30d": 53,
-        "last_commit_age_days": 1,
+        "last_commit_age_days": 2,
         "branch": "main"
       },
       "rigor": {
@@ -702,7 +702,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 139,
+        "last_commit_age_days": 140,
         "branch": "main"
       },
       "rigor": {
@@ -712,7 +712,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 139d"
+        "reason": "dormant \u2014 no commits in 140d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -874,7 +874,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 42,
+        "last_commit_age_days": 43,
         "branch": "main"
       },
       "rigor": {
@@ -884,7 +884,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 42d"
+        "reason": "dormant \u2014 no commits in 43d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -906,8 +906,8 @@
         "implemented": 0
       },
       "git": {
-        "commits_30d": 1,
-        "last_commit_age_days": 30,
+        "commits_30d": 0,
+        "last_commit_age_days": 31,
         "branch": "main"
       },
       "rigor": {
@@ -916,8 +916,8 @@
         "has_license": false
       },
       "health": {
-        "status": "yellow",
-        "reason": "slowing \u2014 30d since last commit"
+        "status": "red",
+        "reason": "dormant \u2014 no commits in 31d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -1043,7 +1043,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 74,
+        "last_commit_age_days": 75,
         "branch": "fix/769-quiz-markdown"
       },
       "rigor": {
@@ -1053,7 +1053,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 74d"
+        "reason": "dormant \u2014 no commits in 75d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -1179,7 +1179,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 74,
+        "last_commit_age_days": 75,
         "branch": "fix/770-engagement-layout"
       },
       "rigor": {
@@ -1189,7 +1189,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 74d"
+        "reason": "dormant \u2014 no commits in 75d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -1212,7 +1212,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 49,
+        "last_commit_age_days": 50,
         "branch": "main"
       },
       "rigor": {
@@ -1222,7 +1222,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 49d"
+        "reason": "dormant \u2014 no commits in 50d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -1245,7 +1245,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 73,
+        "last_commit_age_days": 74,
         "branch": "master"
       },
       "rigor": {
@@ -1255,7 +1255,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 73d"
+        "reason": "dormant \u2014 no commits in 74d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -2881,7 +2881,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 37,
+        "last_commit_age_days": 38,
         "branch": "main"
       },
       "rigor": {
@@ -2891,7 +2891,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 37d"
+        "reason": "dormant \u2014 no commits in 38d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -2914,7 +2914,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 161,
+        "last_commit_age_days": 162,
         "branch": "main"
       },
       "rigor": {
@@ -2924,7 +2924,7 @@
       },
       "health": {
         "status": "green",
-        "reason": "deferred \u2014 intentionally parked, resumes later (161d quiet)"
+        "reason": "deferred \u2014 intentionally parked, resumes later (162d quiet)"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -2947,7 +2947,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 69,
+        "last_commit_age_days": 70,
         "branch": "main"
       },
       "rigor": {
@@ -2957,7 +2957,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 69d"
+        "reason": "dormant \u2014 no commits in 70d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -2980,7 +2980,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 51,
+        "last_commit_age_days": 52,
         "branch": "main"
       },
       "rigor": {
@@ -2990,7 +2990,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 51d"
+        "reason": "dormant \u2014 no commits in 52d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3013,7 +3013,7 @@
       },
       "git": {
         "commits_30d": 3,
-        "last_commit_age_days": 14,
+        "last_commit_age_days": 15,
         "branch": "feat/expense-feed-entity-dedup"
       },
       "rigor": {
@@ -3022,8 +3022,8 @@
         "has_license": false
       },
       "health": {
-        "status": "green",
-        "reason": "active, no feature list, tests+docs"
+        "status": "yellow",
+        "reason": "slowing \u2014 15d since last commit"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3046,7 +3046,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 90,
+        "last_commit_age_days": 91,
         "branch": "main"
       },
       "rigor": {
@@ -3056,7 +3056,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 90d"
+        "reason": "dormant \u2014 no commits in 91d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3079,7 +3079,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 77,
+        "last_commit_age_days": 78,
         "branch": "feat/qwen-intl-endpoint"
       },
       "rigor": {
@@ -3089,7 +3089,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 77d"
+        "reason": "dormant \u2014 no commits in 78d"
       },
       "staleness": {
         "reviewed_sha": "3b08f4422ee003ee764303161b5c4ce9d236216a",
@@ -3112,7 +3112,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 128,
+        "last_commit_age_days": 129,
         "branch": "main"
       },
       "rigor": {
@@ -3122,7 +3122,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 128d"
+        "reason": "dormant \u2014 no commits in 129d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3145,7 +3145,7 @@
       },
       "git": {
         "commits_30d": 9,
-        "last_commit_age_days": 1,
+        "last_commit_age_days": 2,
         "branch": "main"
       },
       "rigor": {
@@ -3178,7 +3178,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 167,
+        "last_commit_age_days": 168,
         "branch": "main"
       },
       "rigor": {
@@ -3188,7 +3188,7 @@
       },
       "health": {
         "status": "green",
-        "reason": "stable \u2014 released library (167d, low-touch by design)"
+        "reason": "stable \u2014 released library (168d, low-touch by design)"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3211,7 +3211,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 38,
+        "last_commit_age_days": 39,
         "branch": "main"
       },
       "rigor": {
@@ -3221,7 +3221,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 38d"
+        "reason": "dormant \u2014 no commits in 39d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3244,7 +3244,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 115,
+        "last_commit_age_days": 116,
         "branch": "feat/poc-core"
       },
       "rigor": {
@@ -3254,7 +3254,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 115d"
+        "reason": "dormant \u2014 no commits in 116d"
       },
       "staleness": {
         "reviewed_sha": null,
@@ -3277,7 +3277,7 @@
       },
       "git": {
         "commits_30d": 0,
-        "last_commit_age_days": 81,
+        "last_commit_age_days": 82,
         "branch": "main"
       },
       "rigor": {
@@ -3287,7 +3287,7 @@
       },
       "health": {
         "status": "red",
-        "reason": "dormant \u2014 no commits in 81d"
+        "reason": "dormant \u2014 no commits in 82d"
       },
       "staleness": {
         "reviewed_sha": "837dfb50e0e2b3329d59ecad41d17e1c9f37841d",
@@ -3299,9 +3299,9 @@
   "summary": {
     "projects": 30,
     "health": {
-      "green": 3,
+      "green": 2,
       "yellow": 4,
-      "red": 23
+      "red": 24
     },
     "staleness": {
       "fresh": 0,
