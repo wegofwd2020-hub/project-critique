@@ -5,13 +5,13 @@
 |---|---|
 | Product repo | `wegofwd2020-hub/StudyBuddy_OnDemand` |
 | Branch | `main` |
-| Git commit | `8b13b2ff` (as of 2026-11-16) |
+| Git commit | `e8cfd5b5` (as of 2026-12-19) |
 | Product version | —  (commit-based; no release version) |
-| Doc updated | 2026-11-16 |
-| Last deployed | not deployed — late-build; local Docker only (Epic 2 hosting pending) |
+| Doc updated | 2026-12-19 |
+| Last deployed | 2026-12-17 18:56 UTC — live on demo VPS via `deploy-demo.yml` (run 50131986183, `a444e88f`); production hosting (Epic 2) still pending |
 <!-- doc-meta:end -->
 
-**Reviewed:** 2026-10-01 (v1.9 — refresh: numbers re-measured on `main` @ `9f480a7e`; 241-commit window; **reports overhaul** — every teacher report gained Grade/Stream filters, a rebuilt engagement report (#770), new alert types (student stopped working #743, student stuck on unit #737), consistent "no activity" naming; **quiz integrity wave** — duplicate-option grading fix (#754), balanced answer positions (#779), question registry backfill (ADR-008 Phase 3a, #728), quiz answer review for school reviewers (#762); **Tutorial content type** (#756) joins Lesson + Quiz; **school localization foundation** (#827) — currency/timezone/number formatting per school; **`/health/deep`** comprehensive 6-service health check endpoint; anthropic SDK 0.28→0.125 unbreak (#726, Claude calls were silently broken); Next.js RCE patch 16.3.0→16.3.4 (#738); 77 platform curricula authored and loaded; still not deployed) · 2026-09-01 (v1.8 — refresh: numbers re-measured on `main` @ `b686be7`; **server-side quiz grading** closes a grade-integrity gap (client score no longer trusted); live-stack `quiz_suite` born from the #524 mocked-past-the-seam P0 escape — a real "mock discipline" lesson; ADR-007 (academic calendar) + ADR-008 (delivery calibration) added, both shipped ahead of the ADR flipping Accepted; independent-teacher Solo/Growth/Pro tier fully live with Stripe checkout/upgrade/downgrade/cancel; portal-wide warm-neutrals + a11y contrast pass (#189) resolves 2 of 3 disabled axe rules; Epic 18 corporate-compliance scenario catalog shipped as a gated in-app demo, Epic 17 fork still CONTESTED; Epic 2 production-hosting decision still the headline gap) · 2026-06-09 (v1.7 — refresh: numbers re-measured on `main` @ `d50bc3e`; school onboarding wizard #420; "Administration" top-bar menu #415/#417; ADR-005 school_admin superset role + single-key uniqueness; ADR-006 multi-provider LLM formalized; backup restore-path + PII hardening #410/#411/#413; classroom curriculum picker #418; banyan favicon/branding; `purge_account.py`) · 2026-06-02 (v1.6 — refresh: numbers re-measured on `main` @ `0d7abe1`; Curriculum Authoring Studio (Epic 12) shipped; book-export #400 + publish-gating #401/#402; ADR-004 sends the standalone author-your-own-book product to the Mentible repo) · 2026-05-24 (v1.5 — numbers re-measured; `teacher_capabilities` #358; corporate-L&D epics 17/18 surfaced) · May 2026 (v1.4 — visual-library wave 1+2, four bug close-outs, PAI removal)
+**Reviewed:** 2026-12-19 (v2.0 — refresh: measured on `origin/main` @ `e8cfd5b5` (2026-12-19); 180-commit window `9f480a7e`→`e8cfd5b5` (78 are nightly progress-chart commits); **main is in a stabilisation phase** — 57 fix / 16 feat / 35 CI-deploy-debug commits in the window, with the 2026-10-06/07 sign-in debug-logging episode and the deploy-pipeline fix storm as the main process signals; **Scenario 1 age and consent rules** shipped with tests (#946); demo snapshot tooling (#945); school roster/reports correctness fixes; static inventory and lint re-measured, the test suite itself **not re-run** in this pass; see **What Changed Since v1.9 (2026-12-19 refresh)** below) · 2026-10-01 (v1.9 — refresh: numbers re-measured on `main` @ `9f480a7e`; 241-commit window; **reports overhaul** — every teacher report gained Grade/Stream filters, a rebuilt engagement report (#770), new alert types (student stopped working #743, student stuck on unit #737), consistent "no activity" naming; **quiz integrity wave** — duplicate-option grading fix (#754), balanced answer positions (#779), question registry backfill (ADR-008 Phase 3a, #728), quiz answer review for school reviewers (#762); **Tutorial content type** (#756) joins Lesson + Quiz; **school localization foundation** (#827) — currency/timezone/number formatting per school; **`/health/deep`** comprehensive 6-service health check endpoint; anthropic SDK 0.28→0.125 unbreak (#726, Claude calls were silently broken); Next.js RCE patch 16.3.0→16.3.4 (#738); 77 platform curricula authored and loaded; still not deployed) · 2026-09-01 (v1.8 — refresh: numbers re-measured on `main` @ `b686be7`; **server-side quiz grading** closes a grade-integrity gap (client score no longer trusted); live-stack `quiz_suite` born from the #524 mocked-past-the-seam P0 escape — a real "mock discipline" lesson; ADR-007 (academic calendar) + ADR-008 (delivery calibration) added, both shipped ahead of the ADR flipping Accepted; independent-teacher Solo/Growth/Pro tier fully live with Stripe checkout/upgrade/downgrade/cancel; portal-wide warm-neutrals + a11y contrast pass (#189) resolves 2 of 3 disabled axe rules; Epic 18 corporate-compliance scenario catalog shipped as a gated in-app demo, Epic 17 fork still CONTESTED; Epic 2 production-hosting decision still the headline gap) · 2026-06-09 (v1.7 — refresh: numbers re-measured on `main` @ `d50bc3e`; school onboarding wizard #420; "Administration" top-bar menu #415/#417; ADR-005 school_admin superset role + single-key uniqueness; ADR-006 multi-provider LLM formalized; backup restore-path + PII hardening #410/#411/#413; classroom curriculum picker #418; banyan favicon/branding; `purge_account.py`) · 2026-06-02 (v1.6 — refresh: numbers re-measured on `main` @ `0d7abe1`; Curriculum Authoring Studio (Epic 12) shipped; book-export #400 + publish-gating #401/#402; ADR-004 sends the standalone author-your-own-book product to the Mentible repo) · 2026-05-24 (v1.5 — numbers re-measured; `teacher_capabilities` #358; corporate-L&D epics 17/18 surfaced) · May 2026 (v1.4 — visual-library wave 1+2, four bug close-outs, PAI removal)
 **Prior reviews:** v1.3 April 2026 (Epic 10 / Epic 11 / Streams) · v1.2 March 2026 · v1.1 Feb 2026
 **Repos:** `wegofwd2020-hub/StudyBuddy_OnDemand` · `wegofwd2020-hub/studybuddy-docs` · sibling: `wegofwd2020-hub/Mentible` (brand **Mentible**, see [mentible-critique.md](mentible-critique.md))
 **Phase:** Late-build / pre-production
@@ -46,6 +46,52 @@ The Playwright suite has grown from 3 student-path specs to 16 spec files totall
 The remaining risks are second-tier: `APP_ENV` is still not asserted against a valid enum at startup; the Redis-backed auth rate-limiter and the slowapi in-process limiter still coexist; pool arithmetic is logged but not a hard assertion; load/performance tests are still absent; and the E2E suite, while much broader, remains weighted toward accessibility coverage rather than functional teacher/admin flows. L-6 (retention sweeper) was paused deliberately; a handful of Epic 10 tickets (L-7..L-10) and Epic 11 tickets (C-5 regen in flight, C-7 PDF smoke, C-8 mobile parity) remain open.
 
 ---
+
+## What Changed Since v1.9 (2026-12-19 refresh)
+
+**Scope of this pass.** Measured against `origin/main` at `e8cfd5b5` (exported with `git archive`, the user's checkout was not touched). The static inventory and lint were re-measured. The test suites, frontend lint and typecheck, Bandit, pip-audit and gitleaks were **not run** in this pass, so their results are the last CI state from the prior review, not re-verified. Sections 1–7 below keep the v1.9 assessment except where a bullet here says otherwise.
+
+**Static inventory at `e8cfd5b5`** (counted from the tree, not from a test run):
+
+| Measure | v1.9 (`9f480a7e`) | v2.0 (`e8cfd5b5`) | Note |
+|---|---|---|---|
+| Alembic migrations | 68 (latest 0068) | **75** (latest `0075_normalize_email_lowercase`) | +7 in window |
+| Backend test files | — | 175 | `def test_` count: **1,746** (static; not executed) |
+| Web unit test files (Vitest) | — | 95 | not executed |
+| Playwright specs | 19 | 19 | unchanged; CI runs only the 3 student-flow specs |
+| Mobile test files | — | 10 | |
+| ADR files | 8 ADRs cited in v1.8 | ADR-001, 004–008 in `docs/` | numbers 002/003 absent from the tree; the doc should say why |
+| Pinned runtime | — | fastapi 0.123.0, starlette 0.49.1, alembic 1.18.4, anthropic 0.125.0; Next `^16.3.8`, React 19.2.5 | |
+
+**Lint and format (re-run).** `ruff check src/` → all checks pass. `ruff format --check src/` → 155 files formatted. Local ruff is 0.15.8; CI pins 0.15.10. Immaterial for this result, but the two should be aligned.
+
+**Security posture changes in the window.**
+
+- **Sign-in debug logging reached `main`.** Between 2026-10-06 and 2026-10-07, commits added unguarded `console.log` calls on the sign-in path, including one that logged email addresses and error objects, then removed the `NODE_ENV` guard, then removed the logs (`security(signin): remove debug console logs leaking email and error objects`). A `grep` for `console.log|console.debug` under `web/src` at `e8cfd5b5` returns **zero hits**, so the current tree is clean. The process gap stands: investigation logging in an authentication path was merged to `main` and the fix came after the exposure window. Recommend a pre-merge check that rejects new `console.log` in auth-related files, and a sign-in logging policy.
+- **Auth case-sensitivity fixes** (4 `fix(auth)` commits, 2026-11-23/24): local login, password reset and email storage were made case-insensitive, and retired teachers were excluded from lookup. The lookup path is now the right place to look for account-enumeration and duplicate-account issues; no regression test was verified in this pass.
+- **Age and consent rules** (`feat(consent)`, #946, 2026-12-17) add Scenario 1 age/mode gating for a student population that includes minors. This is the highest-stakes change in the window. It ships with tests (the Scenario 1 suite runs in CI), but its review is not verified here. Priority: review the rules against the school consent model before the next pilot.
+- **Secrets and token patterns.** A tree-wide grep for Anthropic, GitHub PAT and AWS key formats returns **no hits**. `.gitleaksignore` exists and the nightly gitleaks job scans full history. The gitleaks run itself was not repeated here.
+- **Dependency risk is a standing accepted-risk list.** `test.yml` `pip-audit` now ignores **12** advisories. Four starlette advisories are accepted because the pinned fastapi 0.123.0 caps starlette below 1.0; tracked in #379. Two python-jose/ecdsa items have no upstream fix. Each ignore carries a written rationale, which is good practice, but the list is growing. Review it at each release.
+- **Row-level security.** A literal grep finds **16** `ENABLE ROW LEVEL SECURITY` statements across the migrations. The v1.8 note claims RLS on 21 tenant tables. The two figures may both be correct (tables enabled in a loop), but this pass did not reconcile them; treat the 21 as unverified until a migration-level audit runs.
+
+**Delivery and deployment.**
+
+- **Auto-deploy on push to `main` exists.** `deploy-demo.yml` builds images and deploys to a demo VPS via SSH on every push to `main` (`DEMO_VPS_HOST`, `DEMO_VPS_SSH_KEY` secrets). The `deploy/studybuddy/` config targets a named server (commit `feat(deploy): studybuddy server config`, 2026-10-07, followed by HTTPS and production web mode). **Confirmed by the maintainer (2026-12-19):** the demo VPS is live. The header *Last deployed* field now records the last successful `deploy-demo.yml` run (2026-12-17 18:56 UTC, `a444e88f`). Production hosting (Epic 2) is still pending.
+- **Deploy pipeline churn.** 35 CI, deploy and debug commits in the window. Most landed on 2026-10-07 as a sequence of cache-busting, env-file-race and sudo fixes (`debug(deploy)` commits included). The end state is reasonable, but the run took many attempts to converge. Recommend a dry-run target and a single documented deploy runbook before the next deploy change.
+- **CI on `main` was red at one point** (`ci: unblock main lint (auth0 typing + python-jose CVE ignore)`, 2026-10-11). The lint gate is now green (above). Add a branch-protection rule that requires the lint job, if not already set.
+
+**Test and CI coverage.**
+
+- CI jobs at `e8cfd5b5`: backend lint and security (ruff, format, Bandit, pip-audit); backend tests on Postgres (pgvector) and Redis with `alembic upgrade head`, coverage and per-module thresholds, and the Scenario 1 suite; frontend lint, prettier, typecheck and Vitest; a student-flow Playwright job (3 paths); nightly secrets scan and vulnerability scan; doc-drift and glossary-drift checks.
+- **Gap:** the browser suite (19 specs) runs only three paths in CI. The v1.8 incident (#524, mocked suite missed a real grading bug) motivated the live-stack `quiz_suite`, which runs outside normal CI. Its run frequency should be stated in the runbook.
+
+**Priority actions, updated.**
+
+1. Resolve the deploy-state conflict: set the header's *Last deployed* field from the actual state of the demo VPS and `studybuddy` server.
+2. Review the Scenario 1 age and consent rules (#946) against the school consent model before any pilot.
+3. Add a pre-merge check that blocks `console.log` in authentication paths.
+4. Reconcile the RLS table count (16 statements vs the 21 cited earlier) with a migration audit.
+5. Run the full backend, Vitest and Playwright suites at `e8cfd5b5` and record pass/skip counts in the next refresh. Run the gitleaks and pip-audit jobs locally at the same commit.
 
 ## What Changed Since v1.8 (2026-10-01 refresh)
 
