@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;" value="WeGoFwd2020 shared libraries &amp; services — verified dependencies (2026-09-03). Arrow = &amp;quot;is used by&amp;quot;.">
+        <mxCell id="title" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;" value="WeGoFwd2020 shared libraries &amp; services — verified dependencies (2026-12-28). Arrow = &amp;quot;is used by&amp;quot;.">
           <mxGeometry height="24" width="680" x="40" y="40" as="geometry" />
         </mxCell>
 
@@ -59,6 +59,18 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
+        <mxCell id="e-llm-sb" parent="1" edge="1" source="llm" target="sb" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#6c8ebf;fontColor=#6c8ebf;" value="pip v0.1.2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- wegofwd-arivu (rights-cleared corpus; in-process retrieval, not an LLM seam) -->
+        <mxCell id="arivu" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;align=center;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="wegofwd-arivu&#10;(shared corpus)">
+          <mxGeometry height="64" width="160" x="330" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="e-arivu-kathai" parent="1" edge="1" source="arivu" target="kathai" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#d6b656;fontColor=#b38f00;" value="git pin fa6e57b (KC-21 grounding)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
         <!-- wegofwd-secure edges -->
         <mxCell id="e-secure-self" parent="1" edge="1" source="secure" target="mentible" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#82b366;fontColor=#82b366;" value="pip v0.1.0">
           <mxGeometry relative="1" as="geometry" />
@@ -71,7 +83,7 @@
         </mxCell>
 
         <!-- wegofwd-video edges -->
-        <mxCell id="e-video-pramana" parent="1" edge="1" source="video" target="pramana" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#d79b00;fontColor=#d79b00;" value="pip v1.0.0">
+        <mxCell id="e-video-pramana" parent="1" edge="1" source="video" target="pramana" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#d79b00;fontColor=#d79b00;" value="pip v1.1.0">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e-video-kathai" parent="1" edge="1" source="video" target="kathai" style="endArrow=classic;html=1;rounded=1;curved=1;strokeColor=#d79b00;fontColor=#d79b00;" value="pip v1.0.0">
@@ -99,8 +111,8 @@
         </mxCell>
 
         <!-- Legend -->
-        <mxCell id="legend" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;spacingLeft=4;" value="Legend&#10;──▶ solid  = code-verified pip dependency (import + pinned in pyproject/requirements)&#10;┄┄▶ dashed = intended end-state, NOT yet wired in code&#10;Purple dashed node = shared operator toolkit (not a pip library).&#10;Note: wegofwd-llm is now at v0.2.0. Version skew across consumers — Mentible v0.2.0 (current); pramana v0.1.1; StudyBuddy_OnDemand v0.1.2; wegofwd-expenses (billclassify/billextract) unpinned. StudyBuddy_OnDemand &amp; Thittam are further wegofwd-llm consumers (shown here via orchestration; their llm edges not drawn).&#10;wegofwd-video (ADR-026; pkg v1.0.0, pramana &amp; kathai-chithiram now both on v1.0.0) — Mentible planned.&#10;wegofwd-text2audio (PoC v0.0.1) is a planned wegofwd-llm consumer (Haiku answer stage) — dashed: the audio/LLM path is gated for a later task, not wired in current code.&#10;local_watch (fleet monitor, deployed 2026-08-31) is a code-verified wegofwd-llm[anthropic] v0.2.0 consumer — its LLM recommendation layer imports + pins the shared library (solid edge). doc-digest &amp; timesheet were checked and do NOT import wegofwd-llm, so they are correctly not drawn.&#10;wegofwd-orchestration: a dependency-free operator toolkit (triage → taskforge → critique-gate) that orchestrates the product repos and supplies the progress_inflight seam used by StudyBuddy_OnDemand &amp; Thittam's nightly progress generators; it consumes none of the shared libraries.&#10;medtracker (added 2026-07-14) is deliberately NOT drawn: its pyproject pins only Django, django-allauth, cryptography &amp; requests — zero shared-library edges, and no LLM at runtime. AGASTYA, atri-sangam and wegofwd-hub are likewise NOT drawn — zero shared-library edges and no runtime LLM (AGASTYA + atri-sangam are the deterministic no-model line; wegofwd-hub is a local launcher). These four consume nothing from this diagram.">
-          <mxGeometry height="185" width="710" x="40" y="800" as="geometry" />
+        <mxCell id="legend" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;spacingLeft=4;" value="Legend&#10;──▶ solid  = code-verified pip dependency (import + pinned in pyproject/requirements)&#10;┄┄▶ dashed = intended end-state, NOT yet wired in code&#10;Purple dashed node = shared operator toolkit (not a pip library).&#10;Note: wegofwd-llm is now at v0.2.0. Version skew across consumers — Mentible v0.2.0 (current); pramana v0.1.1; StudyBuddy_OnDemand v0.1.2 (code-verified, edge drawn); wegofwd-expenses (billclassify/billextract) unpinned. Thittam has no wegofwd-llm import (orchestration edge only).&#10;wegofwd-video (ADR-026; pkg v1.1.0 — pramana on v1.1.0, kathai-chithiram still pinned v1.0.0) — Mentible planned.&#10;wegofwd-arivu (rights-cleared, citable special-needs practice corpus; ADR-009/010/011/012) is the third shared service: kathai-chithiram imports it for retrieval grounding (KC-21), pinned by commit fa6e57b (not a tag). It is stdlib-only and holds no personal data.&#10;wegofwd-text2audio (PoC v0.0.1) is a planned wegofwd-llm consumer (Haiku answer stage) — dashed: the audio/LLM path is gated for a later task, not wired in current code.&#10;local_watch (fleet monitor, deployed 2026-08-31) is a code-verified wegofwd-llm[anthropic] v0.2.0 consumer — its LLM recommendation layer imports + pins the shared library (solid edge). doc-digest &amp; timesheet were checked and do NOT import wegofwd-llm, so they are correctly not drawn.&#10;wegofwd-orchestration: a dependency-free operator toolkit (triage → taskforge → critique-gate) that orchestrates the product repos and supplies the progress_inflight seam used by StudyBuddy_OnDemand &amp; Thittam's nightly progress generators; it consumes none of the shared libraries.&#10;medtracker (added 2026-07-14) is deliberately NOT drawn: its pyproject pins only Django, django-allauth, cryptography &amp; requests — zero shared-library edges, and no LLM at runtime. AGASTYA, atri-sangam and wegofwd-hub are likewise NOT drawn — zero shared-library edges and no runtime LLM (AGASTYA + atri-sangam are the deterministic no-model line; wegofwd-hub is a local launcher). These four consume nothing from this diagram.">
+          <mxGeometry height="215" width="710" x="40" y="800" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
