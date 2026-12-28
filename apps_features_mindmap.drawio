@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;" value="WeGoFwd2020 portfolio - feature mind-maps (5 products + internal tools) - 2026-09-03" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;" value="WeGoFwd2020 portfolio - feature mind-maps (5 products + internal tools) - 2026-12-28" vertex="1">
           <mxGeometry height="30" width="1200" x="20" y="20" as="geometry" />
         </mxCell>
         <mxCell id="l0_0_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;" value="Course versioning" vertex="1">
@@ -37,7 +37,7 @@
         <mxCell id="g0_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#b0c4de;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;arcSize=20;" value="Content Supply Chain" vertex="1">
           <mxGeometry height="36" width="160" x="250" y="252" as="geometry" />
         </mxCell>
-        <mxCell id="l0_2_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;" value="Assignment state machine (domain)" vertex="1">
+        <mxCell id="l0_2_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;" value="Assign / play / grade runtime" vertex="1">
           <mxGeometry height="24" width="195" x="460" y="342" as="geometry" />
         </mxCell>
         <mxCell id="l0_2_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;" value="Configurable cooldowns" vertex="1">
@@ -52,13 +52,13 @@
         <mxCell id="g0_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#b0c4de;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;arcSize=20;" value="Assignment &amp; Delivery" vertex="1">
           <mxGeometry height="36" width="160" x="250" y="378" as="geometry" />
         </mxCell>
-        <mxCell id="l0_3_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="PDF certificates (planned)" vertex="1">
+        <mxCell id="l0_3_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="PDF certificates (built)" vertex="1">
           <mxGeometry height="24" width="195" x="460" y="468" as="geometry" />
         </mxCell>
         <mxCell id="l0_3_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="Self-attestation (planned)" vertex="1">
           <mxGeometry height="24" width="195" x="460" y="496" as="geometry" />
         </mxCell>
-        <mxCell id="l0_3_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="Public verification (planned)" vertex="1">
+        <mxCell id="l0_3_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="Public verification (built)" vertex="1">
           <mxGeometry height="24" width="195" x="460" y="524" as="geometry" />
         </mxCell>
         <mxCell id="l0_3_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;arcSize=20;dashed=1;fontColor=#7f7f7f;" value="Expiry (planned)" vertex="1">
@@ -235,7 +235,7 @@
         <mxCell id="l1_0_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Scene-script contract" vertex="1">
           <mxGeometry height="24" width="195" x="1220" y="146" as="geometry" />
         </mxCell>
-        <mxCell id="l1_0_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Offline generation (no LLM)" vertex="1">
+        <mxCell id="l1_0_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Offline gen · arivu grounding" vertex="1">
           <mxGeometry height="24" width="195" x="1220" y="174" as="geometry" />
         </mxCell>
         <mxCell id="g1_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#b9d7a8;strokeColor=#82b366;fontSize=11;fontStyle=1;arcSize=20;" value="Generation &amp; Narrative" vertex="1">
@@ -244,7 +244,7 @@
         <mxCell id="l1_1_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Matplotlib stick-figure (v1)" vertex="1">
           <mxGeometry height="24" width="195" x="1220" y="216" as="geometry" />
         </mxCell>
-        <mxCell id="l1_1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Blender Grease Pencil (v2)" vertex="1">
+        <mxCell id="l1_1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Blender renderer (v2, built)" vertex="1">
           <mxGeometry height="24" width="195" x="1220" y="244" as="geometry" />
         </mxCell>
         <mxCell id="l1_1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;arcSize=20;" value="Per-character voices + SFX" vertex="1">
@@ -550,7 +550,7 @@
         <mxCell id="l2_6_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;arcSize=20;" value="Admin audit trail" vertex="1">
           <mxGeometry height="24" width="200" x="1980" y="958" as="geometry" />
         </mxCell>
-        <mxCell id="l2_6_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;arcSize=20;" value="Library shelves" vertex="1">
+        <mxCell id="l2_6_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;arcSize=20;" value="Author Commons + shelves" vertex="1">
           <mxGeometry height="24" width="200" x="1980" y="986" as="geometry" />
         </mxCell>
         <mxCell id="g2_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#ffcc80;strokeColor=#d79b00;fontSize=11;fontStyle=1;arcSize=20;" value="User &amp; Admin" vertex="1">
@@ -719,7 +719,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="g2_sme" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#ffcc80;strokeColor=#d79b00;fontSize=11;fontStyle=1;arcSize=20;" value="&lt;b&gt;SME Studio (ADR-037)&lt;/b&gt;&lt;br&gt;Capture→Validate→Share · Expert approval&lt;br&gt;Publish→Library (EPUB/PDF) · Studio theming&lt;br&gt;&lt;font color=&quot;#9a9a9a&quot;&gt;(hosted library ADR-033 designed)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="72" width="230" x="1740" y="1360" as="geometry" />
+          <mxGeometry height="112" width="290" x="1720" y="1360" as="geometry" />
         </mxCell>
         <mxCell id="e2_rsme" parent="1" edge="1" source="root2" target="g2_sme" style="edgeStyle=entityRelationEdgeStyle;curved=1;startArrow=none;endArrow=none;rounded=0;strokeColor=#d79b00;strokeWidth=1.5;">
           <mxGeometry relative="1" as="geometry" />
